@@ -1,0 +1,217 @@
+/* ليلى — themes.css : ثلاث باليتات «برو». الأكسنت واحد، والباقي رمادي محايد.
+   الاختيار من الرابط: ?theme=graphite | warm | light  (وبيتحفظ محليًا) */
+
+/* ============ ١. جرافيت محايد ============ */
+[data-theme="graphite"]{
+  --bg:#0E0F11;
+  --bg-deep:#0A0B0C;
+  --panel:#121316;
+  --card:#17191C;
+  --card-2:#1C1F23;
+  --card-3:#22262B;
+  --line:#2B2F35;
+  --line-soft:#232629;
+  --text:#ECEDEF;
+  --muted:#9BA1A9;
+  --muted-2:#6E747C;
+  --ink-1:#DCDFE3;
+  --ink-2:#C9CDD3;
+  --ink-3:#A7ADB5;
+  --ink-4:#8F959D;
+  --ink-5:#5C636B;
+  --track:#24272C;
+  --hover:#1D2024;
+  --hover-line:#33383F;
+  --hover-2:rgba(255,255,255,.04);
+  --hairline:rgba(255,255,255,.07);
+  --input-bg:#131518;
+  --tabbar-bg:rgba(14,15,17,.94);
+  --topbar-bg:rgba(14,15,17,.96);
+  --chip-bg:#202329;
+  --chip-fg:#C9CDD3;
+  --chip-line:#2A2E35;
+  --chip-dot:#8A9098;
+  --gold:#E6E8EB;
+  --gold-2:#F5F6F7;
+  --gold-dim:rgba(230,232,235,.10);
+  --on-accent:#0E0F11;
+  --accent-bar:#C9CDD3;
+  --accent-line:rgba(230,232,235,.30);
+  --green:#57B67C;
+  --red:#D9635A;
+  --blue:#8F959D;
+  --purple:#8F959D;
+  --teal:#8F959D;
+  --orange:#8F959D;
+  --pink:#8F959D;
+  --glow-1:transparent;
+  --glow-2:transparent;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+
+/* ============ ٢. غامق دافي ============ */
+[data-theme="warm"]{
+  --bg:#111318;
+  --bg-deep:#0D0F13;
+  --panel:#15171C;
+  --card:#1A1D24;
+  --card-2:#20242C;
+  --card-3:#262B34;
+  --line:#2B313B;
+  --line-soft:#232830;
+  --text:#E9EBEF;
+  --muted:#A0A6B0;
+  --muted-2:#747B86;
+  --ink-1:#DDE1E7;
+  --ink-2:#C6CCD5;
+  --ink-3:#A6ADB8;
+  --ink-4:#8C939E;
+  --ink-5:#5A616C;
+  --track:#262B33;
+  --hover:#212630;
+  --hover-line:#343B47;
+  --hover-2:rgba(255,255,255,.035);
+  --hairline:rgba(255,255,255,.06);
+  --input-bg:#16181E;
+  --tabbar-bg:rgba(17,19,24,.94);
+  --topbar-bg:rgba(17,19,24,.96);
+  --chip-bg:#232830;
+  --chip-fg:#C6CCD5;
+  --chip-line:#2E343E;
+  --chip-dot:#8C939E;
+  --gold:#35A97A;
+  --gold-2:#4FC292;
+  --gold-dim:rgba(53,169,122,.14);
+  --on-accent:#06120D;
+  --accent-bar:#35A97A;
+  --accent-line:rgba(53,169,122,.45);
+  --green:#35A97A;
+  --red:#D9635A;
+  --blue:#8C939E;
+  --purple:#8C939E;
+  --teal:#8C939E;
+  --orange:#8C939E;
+  --pink:#8C939E;
+  --glow-1:transparent;
+  --glow-2:transparent;
+  --shadow:0 1px 2px rgba(0,0,0,.35);
+}
+
+/* ============ ٣. فاتح نضيف ============ */
+[data-theme="light"]{
+  --bg:#FAFAFA;
+  --bg-deep:#F4F5F7;
+  --panel:#FFFFFF;
+  --card:#FFFFFF;
+  --card-2:#F7F8FA;
+  --card-3:#EFF1F4;
+  --line:#E2E5EA;
+  --line-soft:#EAEDF1;
+  --text:#14161A;
+  --muted:#5B6472;
+  --muted-2:#7C8592;
+  --ink-1:#2A2F37;
+  --ink-2:#3C434D;
+  --ink-3:#525A66;
+  --ink-4:#6A727E;
+  --ink-5:#B7BDC6;
+  --track:#E7EAEF;
+  --hover:#F5F6F8;
+  --hover-line:#D8DDE4;
+  --hover-2:rgba(16,24,40,.04);
+  --hairline:rgba(16,24,40,.08);
+  --input-bg:#F7F8FA;
+  --tabbar-bg:rgba(250,250,250,.96);
+  --topbar-bg:rgba(250,250,250,.94);
+  --chip-bg:#F1F3F6;
+  --chip-fg:#39404B;
+  --chip-line:#E3E7EC;
+  --chip-dot:#6B7480;
+  --gold:#17191E;
+  --gold-2:#2A2D34;
+  --gold-dim:rgba(23,25,30,.07);
+  --on-accent:#FFFFFF;
+  --accent-bar:#17191E;
+  --accent-line:rgba(23,25,30,.35);
+  --green:#1B7F4D;
+  --red:#B42318;
+  --blue:#6A727E;
+  --purple:#6A727E;
+  --teal:#6A727E;
+  --orange:#6A727E;
+  --pink:#6A727E;
+  --glow-1:transparent;
+  --glow-2:transparent;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.05);
+}
+
+/* ============ مشترك: تحييد أي لون جاي من البيانات ============ */
+[data-theme] .badge,
+[data-theme] .stage-badge,
+[data-theme] .chan-pill{
+  background:var(--chip-bg)!important;
+  color:var(--chip-fg)!important;
+  border-color:var(--chip-line)!important;
+  box-shadow:inset 0 0 0 1px var(--chip-line);
+}
+[data-theme] .badge .dot,
+[data-theme] .badge .dot[style]{background:currentColor!important}
+[data-theme] .chan-pill .dot{background:var(--chip-dot)!important}
+[data-theme] .bar__fill{background:var(--accent-bar)!important}
+[data-theme] .stage-badge ~ .dot{background:var(--accent-bar)!important}
+
+/* تمييز القناتين بالشكل والوزن، مش باللون */
+[data-theme] .chan-pill[data-ch="hkawy"]{font-weight:800}
+[data-theme] .chan-pill[data-ch="hkawy"] .dot{border-radius:2px;width:7px;height:7px;flex:0 0 7px}
+[data-theme] .chan-pill[data-ch="mostakawy"]{font-weight:600}
+[data-theme] .chan-pill[data-ch="mostakawy"] .dot{
+  background:transparent!important;border-radius:50%;
+  box-shadow:inset 0 0 0 1.5px var(--chip-dot);
+}
+
+/* بلوك النشر والزراير */
+[data-theme] .publish-block{border-color:var(--line)!important;background:var(--card-2)!important}
+[data-theme] .publish-item .row > span[style]{color:var(--ink-1)!important}
+[data-theme] .publish-item.is-done .publish-item__ico{background:var(--chip-bg);color:var(--chip-fg)}
+[data-theme] .pub-mini__item.is-on{background:var(--card-3);border-color:var(--line);color:var(--ink-1)}
+[data-theme] .btn--gold{background:var(--gold);color:var(--on-accent);box-shadow:none}
+[data-theme] .btn--outline{border-color:var(--accent-line);color:var(--gold)}
+[data-theme] .check-box.is-done svg{stroke:var(--on-accent)}
+[data-theme] .link-pill{color:var(--ink-2);background:var(--chip-bg);border-color:var(--chip-line)}
+[data-theme] .avatar{border-color:var(--line);color:var(--ink-2)}
+[data-theme] .side-brand__logo{background:var(--card-3);color:var(--ink-1);box-shadow:none}
+
+
+/* عناصر ليها ألوان جاية من البيانات أو من الكود */
+[data-theme] .goal-card__ico,
+[data-theme] .lib-card__cat{background:var(--chip-bg)!important;color:var(--chip-fg)!important}
+[data-theme] .dot[style]{background:var(--chip-dot)!important}
+[data-theme] .kpi__ico{background:var(--card-3)!important;color:var(--ink-2)!important}
+[data-theme] .kpi__ico svg{color:var(--ink-2)}
+[data-theme] .prod-seg__bar i{background:var(--ink-4)!important}
+[data-theme] .prod-seg__item:nth-child(1) .prod-seg__bar i{background:var(--ink-3)!important}
+[data-theme] .prod-seg__item:nth-child(5) .prod-seg__bar i{background:var(--green)!important}
+[data-theme] .today-pill{background:var(--gold-dim);color:var(--gold);border-color:var(--accent-line)}
+[data-theme] .seg__opt[data-form-ch].is-active{background:var(--gold)!important;color:var(--on-accent)!important}
+[data-theme] .chan-card__glow{opacity:.12}
+
+
+/* الهيرو في الرئيسية: صورة غامقة، والتدرّج ميفتحش للفاتح */
+[data-theme] .hero::after{background:linear-gradient(180deg,rgba(11,16,32,.22) 0%,rgba(11,16,32,.66) 58%,rgba(11,16,32,.88) 100%)}
+[data-theme="light"] .hero{border-radius:20px;margin:10px 0 0}
+[data-theme="light"] .hero__img{opacity:.9}
+
+
+/* كارت الاقتباس: بدون جلوة بنفسجي/ذهبي */
+[data-theme] .quote-card::after{background:none}
+
+/* اللمسات الخاصة بالباليت الفاتح */
+[data-theme="light"] .card,
+[data-theme="light"] .video-card,
+[data-theme="light"] .kpi{box-shadow:var(--shadow)}
+[data-theme="light"] .btn--ghost{background:var(--card-2);border-color:var(--line);color:var(--ink-1)}
+[data-theme="light"] .lock-note{color:#8A2C2C;background:#FDECEC;border-color:#F5C6C6}
+[data-theme="light"] .lock-note svg{color:#B42318}
+[data-theme="light"] .btn--danger{background:#FDECEC;border-color:#F5C6C6;color:#B42318}
+[data-theme="light"] .detail-cover__play span{border-color:rgba(255,255,255,.9);background:rgba(20,22,26,.45)}
+[data-theme="light"] .tabbar{border-top-color:var(--line)}

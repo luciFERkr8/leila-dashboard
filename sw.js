@@ -1,0 +1,46 @@
+/* ليلى — service worker: تخزين مؤقت لكل ملفات التطبيق عشان يشتغل أوفلاين */
+const CACHE = 'leila-v10';
+const ASSETS = [
+  './', './index.html', './manifest.webmanifest',
+  './assets/css/base.css', './assets/css/components.css', './assets/css/screens.css', './assets/css/themes.css', './assets/css/lock.css',
+  './assets/js/icons.js', './assets/js/store.js', './assets/js/auth.js', './assets/js/views-home.js',
+  './assets/js/views-videos.js', './assets/js/views-extra.js', './assets/js/app.js',
+  './assets/img/icon-192.png', './assets/img/icon-512.png',
+  './assets/img/cover-hero.jpg', './assets/img/ph-hkawy.jpg', './assets/img/ph-mostakawy.jpg',
+  './assets/fonts/cairo-arabic-400-normal.woff2', './assets/fonts/cairo-arabic-600-normal.woff2',
+  './assets/fonts/cairo-arabic-700-normal.woff2', './assets/fonts/cairo-arabic-900-normal.woff2',
+  './assets/fonts/cairo-latin-400-normal.woff2', './assets/fonts/cairo-latin-700-normal.woff2'
+];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (e) => {
+  e.waitUntil(
+    caches.keys().then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
+});
+
+self.addEventListener('fetch', (e) => {
+  if (e.request.method !== 'GET') return;
+  const url = new URL(e.request.url);
+  /* صور ثمبنيل يوتيوب: تتكاش أول مرة عشان تشتغل أوفلاين */
+  if (url.hostname === 'i.ytimg.com') {
+    e.respondWith(caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+      return res;
+    }).catch(() => caches.match(e.request))));
+    return;
+  }
+  if (url.origin !== location.origin) return;
+  e.respondWith(
+    caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+      return res;
+    }).catch(() => caches.match('./index.html')))
+  );
+});

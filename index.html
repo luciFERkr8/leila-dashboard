@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#FAFAFA" />
+<meta name="description" content="ليلى — لوحة إدارة شغل قنوات مودي: الفيديوهات، الجدول، الأهداف، المكتبة." />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="ليلى" />
+<title>ليلى — لوحة إدارة الشغل</title>
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" href="assets/img/icon-192.png" />
+<link rel="apple-touch-icon" href="assets/img/icon-192.png" />
+<link rel="stylesheet" href="assets/css/base.css" />
+<link rel="stylesheet" href="assets/css/components.css" />
+<link rel="stylesheet" href="assets/css/screens.css" />
+<link rel="stylesheet" href="assets/css/themes.css" />
+<link rel="stylesheet" href="assets/css/lock.css" />
+</head>
+<script>
+  /* اختيار الباليت: ?theme=graphite|warm|light — بيتحفظ للزيارة الجاية */
+  (function () {
+    try {
+      var m = /[?&]theme=(graphite|warm|light|gold)/.exec(location.search);
+      if (m) localStorage.setItem('leila.theme', m[1]);
+      var t = m ? m[1] : (localStorage.getItem('leila.theme') || 'light');
+      if (t === 'gold') { localStorage.setItem('leila.theme', 'gold'); return; }
+      if (t === 'graphite' || t === 'warm' || t === 'light') {
+        document.documentElement.setAttribute('data-theme', t);
+        var map = { graphite: '#0E0F11', warm: '#111318', light: '#FAFAFA' };
+        var m2 = document.querySelector('meta[name="theme-color"]');
+        if (m2 && map[t]) m2.setAttribute('content', map[t]);
+      }
+    } catch (e) {}
+  })();
+</script>
+<body class="is-locked">
+<div class="lock" id="lock-screen" role="dialog" aria-modal="true" aria-labelledby="lock-title">
+  <form class="lock__card" id="lock-form" autocomplete="off">
+    <div class="lock__logo"><img src="assets/img/icon-192.png" alt="ليلى" /></div>
+    <h1 class="lock__title" id="lock-title">اللوحة مقفولة</h1>
+    <p class="lock__sub">اكتب كلمة السر عشان تدخل</p>
+    <div class="lock__err" id="lock-err" hidden>كلمة السر غلط، جرّب تاني</div>
+    <input class="input" id="lock-pass" type="password" name="password" placeholder="كلمة السر" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required />
+    <button class="btn btn--gold btn--block" type="submit" style="margin-top:10px">دخول</button>
+    <p class="lock__hint">اللوحة بتفضل مفتوحة لحد ما تقفل التاب.</p>
+  </form>
+</div>
+<div class="app-shell" id="app-shell">
+  <aside class="sidebar" id="sidebar" aria-label="القائمة الجانبية"></aside>
+  <main class="main" id="app" tabindex="-1"></main>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="التنقل"></nav>
+<div class="modal-root" id="modal-root" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<input type="file" id="import-file" accept="application/json,.json" hidden />
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/auth.js"></script>
+<script src="assets/js/views-home.js"></script>
+<script src="assets/js/views-videos.js"></script>
+<script src="assets/js/views-extra.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

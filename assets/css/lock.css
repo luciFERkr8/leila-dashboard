@@ -1,0 +1,25 @@
+/* ليلى — lock.css : شاشة القفل */
+body.is-locked{overflow:hidden}
+body.is-locked .app-shell,body.is-locked .tabbar{display:none!important}
+.lock{display:none}
+body.is-locked .lock{
+  display:grid;place-items:center;position:fixed;inset:0;z-index:90;
+  background:#FAFAFA;padding:22px;
+}
+.lock__card{
+  width:100%;max-width:340px;background:#fff;border:1px solid #E6E7EA;border-radius:20px;
+  padding:26px 22px;text-align:center;box-shadow:0 10px 34px rgba(20,22,26,.07);
+}
+.lock__logo{
+  width:58px;height:58px;border-radius:16px;margin:0 auto 14px;overflow:hidden;
+}
+.lock__logo img{width:100%;height:100%;display:block;object-fit:cover}
+.lock__title{font-size:19px;font-weight:800;color:#14161A;margin:0 0 6px}
+.lock__sub{font-size:12.5px;color:#6B7280;margin:0 0 16px;line-height:1.6}
+.lock__err{font-size:12px;color:#B42318;background:#FDECEC;border:1px solid #F5C6C6;border-radius:9px;padding:7px 10px;margin-bottom:10px;text-align:start}
+.lock .input{height:50px;text-align:center;letter-spacing:.16em;font-size:15px;background:#F5F5F6;border:1px solid #E6E7EA;color:#14161A;border-radius:13px;width:100%}
+.lock .input::placeholder{letter-spacing:0;font-size:13px}
+.lock .input:focus{outline:none;border-color:#17191E;background:#fff}
+.lock__hint{font-size:11px;color:#9AA0A6;margin:14px 0 0;line-height:1.7}
+.lock__card.shake{animation:lockshake .28s}
+@keyframes lockshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
