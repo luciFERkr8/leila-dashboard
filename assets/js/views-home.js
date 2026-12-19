@@ -25,7 +25,7 @@
     var st = L.stage(v.stage), p = L.stageProgress(v), ch = L.channel(v.channel);
     return '' +
       '<article class="video-card" data-open="' + v.id + '" tabindex="0" role="button" aria-label="' + L.esc(v.title) + '">' +
-        '<img class="video-card__thumb" src="' + L.esc(v.cover) + '" alt="" loading="lazy" />' +
+        L.thumb(v, 'video-card__thumb') +
         '<div class="video-card__body">' +
           '<div class="row row--between" style="gap:6px;align-items:flex-start">' +
             '<h3 class="video-card__title grow">' + L.esc(v.title) + '</h3>' +
@@ -70,7 +70,7 @@
     return '' +
       '<tr data-open="' + v.id + '" style="cursor:pointer">' +
         '<td><div class="table__name">' +
-          '<img class="table__thumb" src="' + L.esc(v.cover) + '" alt="" loading="lazy" />' +
+          L.thumb(v, 'table__thumb') +
           '<div><div class="table__title">' + L.esc(v.title) + '</div>' +
           '<div class="table__sub">' + ch.name + '</div></div>' +
         '</div></td>' +
@@ -121,7 +121,7 @@
       var ch = L.channel(v.channel);
       return '' +
         '<div class="appt" data-open="' + v.id + '">' +
-          '<img class="appt__thumb" src="' + L.esc(v.cover) + '" alt="" loading="lazy" />' +
+          L.thumb(v, 'appt__thumb') +
           '<div class="grow"><div class="appt__title">نشر «' + L.esc(v.title) + '»</div>' +
           '<div class="appt__meta">' + ch.short + ' · ' + typeLabel(v.type) + '</div></div>' +
           '<div class="appt__when">' + L.relDay(v.publishDate) + (v.publishTime ? ' - ' + L.fmtTime(v.publishTime) : '') + '</div>' +

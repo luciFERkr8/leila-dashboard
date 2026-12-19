@@ -111,7 +111,7 @@
       '</div>' +
 
       '<div class="detail-cover" style="margin-top:6px">' +
-        '<img src="' + L.esc(v.cover) + '" alt="غلاف الفيديو" />' +
+        L.thumb(v, '', { alt: 'غلاف الفيديو', eager: true }) +
         '<div class="detail-cover__play"><span>' + I('play') + '</span></div>' +
       '</div>' +
 

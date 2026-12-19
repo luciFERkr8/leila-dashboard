@@ -116,6 +116,67 @@
   }
   function clamp(n, a, b) { return Math.max(a, Math.min(b, n)); }
 
+  /* ---------- أغلفة الفيديوهات: الصورة، والبديل النضيف لو مش موجودة ---------- */
+  function hexA(hex, a) {
+    var h = String(hex || '').replace('#', '');
+    if (h.length === 3) h = h[0] + h[0] + h[1] + h[1] + h[2] + h[2];
+    if (!/^[0-9a-fA-F]{6}$/.test(h)) return 'rgba(143,149,157,' + a + ')';
+    return 'rgba(' + parseInt(h.slice(0, 2), 16) + ',' + parseInt(h.slice(2, 4), 16) + ',' + parseInt(h.slice(4, 6), 16) + ',' + a + ')';
+  }
+  /* مسار الغلاف: رابط ثمبنيل لو موجود، وإلا مسار الغلاف المحفوظ */
+  function coverSrc(v) {
+    if (!v) return '';
+    var raw = v.thumbnail || v.thumbUrl || v.cover;
+    return typeof raw === 'string' ? raw.trim() : '';
+  }
+  function phStyle(chId) {
+    var c = chId ? channel(chId) : null;
+    if (!c) return '--ph-a:rgba(143,149,157,.20);--ph-b:rgba(143,149,157,.05);--ph-ink:rgba(236,237,239,.55)';
+    return '--ph-a:' + hexA(c.color, .34) + ';--ph-b:' + hexA(c.color, .18) + ';--ph-ink:' + hexA(c.color, .95);
+  }
+  function phMark(chId) {
+    var c = chId ? channel(chId) : null;
+    return c ? String(c.short || c.name || '•').trim().charAt(0) : '•';
+  }
+  /* بلوك البديل: نفس مقاس الصورة بالظبط، بلون القناة، وفيه حرف صغير */
+  function phHTML(chId, cls) {
+    return '<span class="img-ph' + (cls ? ' ' + cls : '') + '"' + (chId ? ' data-ch="' + esc(chId) + '"' : '') +
+      ' style="' + phStyle(chId) + '" role="img" aria-label="' + esc(phMark(chId)) + '">' +
+      '<span class="img-ph__mark">' + esc(phMark(chId)) + '</span></span>';
+  }
+  /* <img> الغلاف، أو البديل على طول لو مفيش مسار خالص */
+  function thumb(v, cls, opts) {
+    opts = opts || {};
+    var ch = v && v.channel;
+    var src = coverSrc(v);
+    if (!src) return phHTML(ch, cls);
+    return '<img' + (cls ? ' class="' + cls + '"' : '') + ' src="' + esc(src) + '"' +
+      (ch ? ' data-ch="' + esc(ch) + '"' : '') + ' alt="' + esc(opts.alt || '') + '"' +
+      (opts.eager ? '' : ' loading="lazy"') + ' />';
+  }
+  /* لو صورة فشلت تحميلها: نشيلها من الـDOM ونحط البديل في نفس مكانها */
+  function imgFallback(img) {
+    if (!img || img.tagName !== 'IMG' || img.getAttribute('data-ph') === '1') return null;
+    var ch = img.getAttribute('data-ch');
+    if (!ch && img.parentNode && img.parentNode.closest) {
+      var wrap = img.parentNode.closest('[data-ch]');
+      if (wrap) ch = wrap.getAttribute('data-ch');
+    }
+    var span = document.createElement('span');
+    span.className = (img.className ? img.className + ' ' : '') + 'img-ph';
+    span.setAttribute('style', phStyle(ch));
+    span.setAttribute('role', 'img');
+    span.setAttribute('aria-label', phMark(ch));
+    span.setAttribute('data-ph', '1');
+    if (ch) span.setAttribute('data-ch', ch);
+    var mark = document.createElement('span');
+    mark.className = 'img-ph__mark';
+    mark.textContent = phMark(ch);
+    span.appendChild(mark);
+    if (img.parentNode) img.parentNode.replaceChild(span, img);
+    return span;
+  }
+
   /* ---------- البيانات الأولية ---------- */
   function seed() {
     var today = isoDate();
@@ -318,6 +379,7 @@
     board: board, stageLabel: stageLabel, uid: uid, isoDate: isoDate, parseISO: parseISO, addDays: addDays,
     fmtDate: fmtDate, fmtShort: fmtShort, fmtDayMonth: fmtDayMonth, fmtNumeric: fmtNumeric, relDay: relDay, fmtTime: fmtTime,
     compactNum: compactNum, numOrDash: numOrDash, esc: esc, clamp: clamp, pad: pad,
+    coverSrc: coverSrc, thumb: thumb, phHTML: phHTML, imgFallback: imgFallback,
     load: load, save: save, get: get, replace: replace, resetSeed: resetSeed, clearAll: clearAll,
     exportData: exportData, importData: importData, seed: seed,
     channel: channel, stage: stage, priority: priority, libCat: libCat, video: video,

@@ -21,6 +21,12 @@
     file: document.getElementById('import-file')
   };
 
+  /* أي صورة في التطبيق تفشل تحميلها بتتحول لبديل نضيف بنفس المقاس بدل أيقونة مكسورة */
+  document.addEventListener('error', function (e) {
+    var t = e.target;
+    if (t && t.tagName === 'IMG') L.imgFallback(t);
+  }, true);
+
   /* ---------- shell ---------- */
   function renderShell(hash) {
     el.tabbar.innerHTML = NAV.map(function (n) {

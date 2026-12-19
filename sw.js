@@ -1,5 +1,5 @@
 /* ليلى — service worker: تخزين مؤقت لكل ملفات التطبيق عشان يشتغل أوفلاين */
-const CACHE = 'leila-v10';
+const CACHE = 'leila-v11';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './assets/css/base.css', './assets/css/components.css', './assets/css/screens.css', './assets/css/themes.css', './assets/css/lock.css',

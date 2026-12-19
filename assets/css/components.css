@@ -164,3 +164,16 @@
   .detail-cover{max-width:300px}
   .detail-title{font-size:24px}
 }
+
+/* ---------- بديل غلاف الفيديو: بيتعرض لو الصورة مش موجودة أو فشل تحميلها ---------- */
+.img-ph{
+  display:grid;place-items:center;overflow:hidden;
+  background-color:var(--card-3);
+  background-image:linear-gradient(150deg,var(--ph-a,rgba(143,149,157,.22)) 0%,var(--ph-b,rgba(143,149,157,.10)) 100%);
+}
+.img-ph__mark{
+  font-size:15px;font-weight:900;line-height:1;letter-spacing:.4px;
+  color:var(--ph-ink,rgba(236,237,239,.55));opacity:.85;user-select:none;
+}
+.detail-cover .img-ph{width:100%;height:100%;border:0}
+.detail-cover .img-ph__mark{font-size:34px;opacity:.75;align-self:start;margin-top:14%}
