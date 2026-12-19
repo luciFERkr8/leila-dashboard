@@ -1,5 +1,5 @@
 /* ليلى — service worker: تخزين مؤقت لكل ملفات التطبيق عشان يشتغل أوفلاين */
-const CACHE = 'leila-v11';
+const CACHE = 'leila-v12';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './assets/css/base.css', './assets/css/components.css', './assets/css/screens.css', './assets/css/themes.css', './assets/css/lock.css',
@@ -7,6 +7,8 @@ const ASSETS = [
   './assets/js/views-videos.js', './assets/js/views-extra.js', './assets/js/app.js',
   './assets/img/icon-192.png', './assets/img/icon-512.png',
   './assets/img/cover-hero.jpg', './assets/img/ph-hkawy.jpg', './assets/img/ph-mostakawy.jpg',
+  './assets/img/thumb-yt-cfB-Cfn9-KQ.jpg', './assets/img/thumb-yt-2tgL3AOBppI.jpg',
+  './assets/img/thumb-yt-93nrn4dzXn0.jpg', './assets/img/thumb-yt-TxpWIFZY3d0.jpg',
   './assets/fonts/cairo-arabic-400-normal.woff2', './assets/fonts/cairo-arabic-600-normal.woff2',
   './assets/fonts/cairo-arabic-700-normal.woff2', './assets/fonts/cairo-arabic-900-normal.woff2',
   './assets/fonts/cairo-latin-400-normal.woff2', './assets/fonts/cairo-latin-700-normal.woff2'
