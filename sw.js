@@ -1,5 +1,5 @@
 /* ليلى — service worker: تخزين مؤقت لكل ملفات التطبيق عشان يشتغل أوفلاين */
-const CACHE = 'leila-v13';
+const CACHE = 'leila-v14';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './assets/css/base.css', './assets/css/components.css', './assets/css/screens.css', './assets/css/themes.css', './assets/css/lock.css',
@@ -9,6 +9,7 @@ const ASSETS = [
   './assets/img/icon-192.png', './assets/img/icon-512.png',
   './assets/img/cover-hero.jpg', './assets/img/ph-hkawy.jpg', './assets/img/ph-mostakawy.jpg',
   './assets/img/thumb-roof-clay.jpg', './assets/img/thumb-bed.jpg',
+  './assets/img/thumb-sleep-pics.jpg', './assets/img/thumb-mom-guest.jpg',
   './assets/img/thumb-arrive.jpg', './assets/img/thumb-gta6-tunnel.jpg',
   './assets/img/thumb-yt-cfB-Cfn9-KQ.jpg', './assets/img/thumb-yt-2tgL3AOBppI.jpg',
   './assets/img/thumb-yt-93nrn4dzXn0.jpg', './assets/img/thumb-yt-TxpWIFZY3d0.jpg',
