@@ -47,7 +47,7 @@
       if (!v) {
         for (i = 0; i < s.videos.length; i++) {
           var cand = s.videos[i];
-          if (cand && cand.id !== id && sameTitle(cand.title, p.title)) { v = cand; break; }
+          if (cand && cand.source === 'production' && cand.id !== id && sameTitle(cand.title, p.title)) { v = cand; break; }
         }
         if (v) v.id = id;
       }
