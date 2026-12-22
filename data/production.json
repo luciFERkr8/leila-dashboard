@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:15:00+02:00",
+  "updatedAt": "2026-12-22T20:30:00+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -11,7 +11,7 @@
       "priority": "high",
       "publishDate": "2026-12-22",
       "publishTime": "21:00",
-      "thumbnail": "assets/img/thumb-roof-clay.jpg",
+      "thumbnail": "assets/img/thumb-neighbor-above.jpg",
       "links": [
         "https://youtube.com/shorts/_gN4PsvxpUs"
       ],
@@ -55,7 +55,7 @@
       "priority": "mid",
       "publishDate": "2026-12-23",
       "publishTime": "22:45",
-      "thumbnail": "",
+      "thumbnail": "assets/img/thumb-roof-clay.jpg",
       "links": [
         "https://youtube.com/shorts/sV6OIFjwgqk"
       ],
@@ -82,6 +82,26 @@
         "https://youtube.com/shorts/LoWNqpRWUTI"
       ],
       "notes": "مجدول ٢٤ ديسمبر ٩:٣٠ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "bab-yed2",
+      "title": "كل ليلة حد بيدق بابي… ودلوقتي الدقة من جوه",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "mid",
+      "publishDate": "2026-12-24",
+      "publishTime": "22:45",
+      "thumbnail": "assets/img/thumb-door.jpg",
+      "links": [],
+      "notes": "مجدول ٢٤ ديسمبر ١٠:٤٥ م — اللينك بيتأكد ويتضاف",
       "pub": {
         "thumb": true,
         "ai": true,
