@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:30:00+02:00",
+  "updatedAt": "2026-12-22T20:32:00+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -100,8 +100,10 @@
       "publishDate": "2026-12-24",
       "publishTime": "22:45",
       "thumbnail": "assets/img/thumb-door.jpg",
-      "links": [],
-      "notes": "مجدول ٢٤ ديسمبر ١٠:٤٥ م — اللينك بيتأكد ويتضاف",
+      "links": [
+        "https://youtube.com/shorts/KUlnIBDinls"
+      ],
+      "notes": "مجدول ٢٤ ديسمبر ١٠:٤٥ م",
       "pub": {
         "thumb": true,
         "ai": true,
