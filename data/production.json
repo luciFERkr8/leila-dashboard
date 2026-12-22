@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T22:07+02:00",
+  "updatedAt": "2026-12-22T22:11+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -347,6 +347,72 @@
         "https://youtube.com/shorts/YrWFdqDnlKU"
       ],
       "notes": "مجدول 29 ديسمبر ٩:٣٠ م",
+      "pub": {
+        "thumb": false,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "microbus-stop",
+      "title": "الميكروباص اللي بيوقف لوحده",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "mid",
+      "publishDate": "2026-12-29",
+      "publishTime": "22:45",
+      "thumbnail": "",
+      "links": [
+        "https://youtube.com/shorts/wX1FIrOf_s8"
+      ],
+      "notes": "مجدول 29 ديسمبر ١٠:٤٥ م",
+      "pub": {
+        "thumb": false,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "night-market",
+      "title": "سوق الخضار اللي بيفتح بالليل",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "mid",
+      "publishDate": "2026-12-30",
+      "publishTime": "21:30",
+      "thumbnail": "",
+      "links": [
+        "https://youtube.com/shorts/6y5JtxMyrKg"
+      ],
+      "notes": "مجدول 30 ديسمبر ٩:٣٠ م",
+      "pub": {
+        "thumb": false,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "hospital-records",
+      "title": "دور في المستشفى مش في السجلات",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "mid",
+      "publishDate": "2026-12-30",
+      "publishTime": "22:45",
+      "thumbnail": "",
+      "links": [
+        "https://youtube.com/shorts/3iREnG60-CU"
+      ],
+      "notes": "مجدول 30 ديسمبر ١٠:٤٥ م",
       "pub": {
         "thumb": false,
         "ai": true,
