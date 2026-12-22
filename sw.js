@@ -1,12 +1,15 @@
 /* ليلى — service worker: تخزين مؤقت لكل ملفات التطبيق عشان يشتغل أوفلاين */
-const CACHE = 'leila-v12';
+const CACHE = 'leila-v13';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './assets/css/base.css', './assets/css/components.css', './assets/css/screens.css', './assets/css/themes.css', './assets/css/lock.css',
   './assets/js/icons.js', './assets/js/store.js', './assets/js/auth.js', './assets/js/views-home.js',
-  './assets/js/views-videos.js', './assets/js/views-extra.js', './assets/js/app.js',
+  './assets/js/views-videos.js', './assets/js/views-extra.js', './assets/js/app.js', './assets/js/sync.js',
+  './data/production.json',
   './assets/img/icon-192.png', './assets/img/icon-512.png',
   './assets/img/cover-hero.jpg', './assets/img/ph-hkawy.jpg', './assets/img/ph-mostakawy.jpg',
+  './assets/img/thumb-roof-clay.jpg', './assets/img/thumb-bed.jpg',
+  './assets/img/thumb-arrive.jpg', './assets/img/thumb-gta6-tunnel.jpg',
   './assets/img/thumb-yt-cfB-Cfn9-KQ.jpg', './assets/img/thumb-yt-2tgL3AOBppI.jpg',
   './assets/img/thumb-yt-93nrn4dzXn0.jpg', './assets/img/thumb-yt-TxpWIFZY3d0.jpg',
   './assets/fonts/cairo-arabic-400-normal.woff2', './assets/fonts/cairo-arabic-600-normal.woff2',
@@ -38,6 +41,15 @@ self.addEventListener('fetch', (e) => {
     return;
   }
   if (url.origin !== location.origin) return;
+  /* بيانات الإنتاج: من الشبكة الأول عشان أي تحديث يظهر على طول، وكاش لو أوفلاين */
+  if (url.pathname.indexOf('/data/') !== -1) {
+    e.respondWith(fetch(e.request).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(e.request, copy)).catch(() => {});
+      return res;
+    }).catch(() => caches.match(e.request)));
+    return;
+  }
   e.respondWith(
     caches.match(e.request).then((hit) => hit || fetch(e.request).then((res) => {
       const copy = res.clone();
