@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:00:00+02:00",
+  "updatedAt": "2026-12-22T20:15:00+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -12,9 +12,17 @@
       "publishDate": "2026-12-22",
       "publishTime": "21:00",
       "thumbnail": "assets/img/thumb-roof-clay.jpg",
-      "links": ["https://youtube.com/shorts/_gN4PsvxpUs"],
+      "links": [
+        "https://youtube.com/shorts/_gN4PsvxpUs"
+      ],
       "notes": "منشور النهاردة ٢٢ ديسمبر ٩:٠٠ م",
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": false}
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
     },
     {
       "id": "raga3t-m2akher",
@@ -26,9 +34,17 @@
       "publishDate": "2026-12-22",
       "publishTime": "22:45",
       "thumbnail": "assets/img/thumb-arrive.jpg",
-      "links": [],
-      "notes": "هيتجدول النهاردة ١٠:٤٥ م — اللينك بيتضاف أول ما يظهر",
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": false}
+      "links": [
+        "https://youtube.com/shorts/EnsRNUJzopk"
+      ],
+      "notes": "مجدول النهاردة ٢٢ ديسمبر ١٠:٤٥ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
     },
     {
       "id": "shabbak-2",
@@ -38,11 +54,19 @@
       "stage": 7,
       "priority": "mid",
       "publishDate": "2026-12-23",
-      "publishTime": "21:30",
+      "publishTime": "22:45",
       "thumbnail": "",
-      "links": ["https://youtube.com/shorts/sV6OIFjwgqk"],
-      "notes": "مجدول ٢٣ ديسمبر ٩:٣٠ م",
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": false}
+      "links": [
+        "https://youtube.com/shorts/sV6OIFjwgqk"
+      ],
+      "notes": "مجدول ٢٣ ديسمبر ١٠:٤٥ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
     },
     {
       "id": "ta7t-sariri",
@@ -54,9 +78,39 @@
       "publishDate": "2026-12-24",
       "publishTime": "21:30",
       "thumbnail": "assets/img/thumb-bed.jpg",
-      "links": ["https://youtube.com/shorts/LoWNqpRWUTI"],
+      "links": [
+        "https://youtube.com/shorts/LoWNqpRWUTI"
+      ],
       "notes": "مجدول ٢٤ ديسمبر ٩:٣٠ م",
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": false}
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "bnnam-3al-sath",
+      "title": "بننام على السطح",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "mid",
+      "publishDate": "2026-12-23",
+      "publishTime": "21:30",
+      "thumbnail": "",
+      "links": [
+        "https://youtube.com/shorts/fdgA1qOD1RU"
+      ],
+      "notes": "مجدول ٢٣ ديسمبر ٩:٣٠ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
     },
     {
       "id": "gta6-nafa2",
@@ -68,9 +122,18 @@
       "publishDate": "2026-12-23",
       "publishTime": "18:00",
       "thumbnail": "assets/img/thumb-gta6-tunnel.jpg",
-      "links": [],
-      "notes": "مجدول ٢٣ ديسمبر ٦:٠٠ م على يوتيوب وتيك توك — اللينك بيتضاف أول ما يظهر",
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": false}
+      "links": [
+        "https://youtube.com/shorts/CmrNFd2Sh4Y",
+        "https://www.tiktok.com/@ahmed.quran.eg/video/7722192893795896583"
+      ],
+      "notes": "مجدول ٢٣ ديسمبر ٦:٠٠ م على يوتيوب وتيك توك",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
     },
     {
       "id": "omar-w-bab",
@@ -82,8 +145,16 @@
       "publishDate": "2026-12-21",
       "publishTime": "21:00",
       "thumbnail": "https://i.ytimg.com/vi/bInin4gicww/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/bInin4gicww"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/bInin4gicww"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     },
     {
       "id": "bent-mawa3in",
@@ -95,8 +166,16 @@
       "publishDate": "2026-12-19",
       "publishTime": "22:45",
       "thumbnail": "https://i.ytimg.com/vi/2tgL3AOBppI/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/2tgL3AOBppI"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/2tgL3AOBppI"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     },
     {
       "id": "sawt-ommy",
@@ -108,8 +187,16 @@
       "publishDate": "2026-12-19",
       "publishTime": "21:00",
       "thumbnail": "https://i.ytimg.com/vi/TxpWIFZY3d0/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/TxpWIFZY3d0"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/TxpWIFZY3d0"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     },
     {
       "id": "qamisi",
@@ -121,8 +208,16 @@
       "publishDate": "2026-12-18",
       "publishTime": "22:45",
       "thumbnail": "https://i.ytimg.com/vi/93nrn4dzXn0/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/93nrn4dzXn0"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/93nrn4dzXn0"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     },
     {
       "id": "om-eldois",
@@ -134,8 +229,16 @@
       "publishDate": "2026-12-18",
       "publishTime": "21:00",
       "thumbnail": "https://i.ytimg.com/vi/-PmjvrXaTU8/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/-PmjvrXaTU8"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/-PmjvrXaTU8"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     },
     {
       "id": "bs-3alek",
@@ -147,8 +250,16 @@
       "publishDate": "2026-12-21",
       "publishTime": "21:00",
       "thumbnail": "https://i.ytimg.com/vi/gFVwgtoJhVE/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/gFVwgtoJhVE"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/gFVwgtoJhVE"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     },
     {
       "id": "aghla-haga",
@@ -160,8 +271,16 @@
       "publishDate": "2026-12-19",
       "publishTime": "21:00",
       "thumbnail": "https://i.ytimg.com/vi/zFlUS7jORis/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/zFlUS7jORis"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/zFlUS7jORis"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     },
     {
       "id": "sadiq-elkol",
@@ -173,8 +292,16 @@
       "publishDate": "2026-12-18",
       "publishTime": "21:00",
       "thumbnail": "https://i.ytimg.com/vi/ky3-wotApSM/hqdefault.jpg",
-      "links": ["https://youtube.com/shorts/ky3-wotApSM"],
-      "pub": {"thumb": true, "ai": true, "uploaded": true, "scheduled": true, "published": true}
+      "links": [
+        "https://youtube.com/shorts/ky3-wotApSM"
+      ],
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": true
+      }
     }
   ]
 }
