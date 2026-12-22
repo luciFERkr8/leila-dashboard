@@ -1,5 +1,5 @@
 /* ليلى — service worker: تخزين مؤقت لكل ملفات التطبيق عشان يشتغل أوفلاين */
-const CACHE = 'leila-v14';
+const CACHE = 'leila-v15';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './assets/css/base.css', './assets/css/components.css', './assets/css/screens.css', './assets/css/themes.css', './assets/css/lock.css',
@@ -13,6 +13,16 @@ const ASSETS = [
   './assets/img/thumb-arrive.jpg', './assets/img/thumb-gta6-tunnel.jpg',
   './assets/img/thumb-yt-cfB-Cfn9-KQ.jpg', './assets/img/thumb-yt-2tgL3AOBppI.jpg',
   './assets/img/thumb-yt-93nrn4dzXn0.jpg', './assets/img/thumb-yt-TxpWIFZY3d0.jpg',
+  './assets/img/thumb-ktaf-alarm.jpg',
+  './assets/img/thumb-oda2y-adeq.jpg',
+  './assets/img/thumb-3add-shobak.jpg',
+  './assets/img/thumb-sandoq-bareed.jpg',
+  './assets/img/thumb-shaqqa-rakheesa.jpg',
+  './assets/img/thumb-geary-balcona.jpg',
+  './assets/img/thumb-tal3a-15.jpg',
+  './assets/img/thumb-microbus-stop.jpg',
+  './assets/img/thumb-night-market.jpg',
+  './assets/img/thumb-hospital-records.jpg',
   './assets/fonts/cairo-arabic-400-normal.woff2', './assets/fonts/cairo-arabic-600-normal.woff2',
   './assets/fonts/cairo-arabic-700-normal.woff2', './assets/fonts/cairo-arabic-900-normal.woff2',
   './assets/fonts/cairo-latin-400-normal.woff2', './assets/fonts/cairo-latin-700-normal.woff2'
