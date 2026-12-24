@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:00+02:00",
+  "updatedAt": "2026-12-24T22:50+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -96,21 +96,21 @@
       "title": "الراجل اللي في الشباك 2 — تلات خبطات كل ليلة",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
-      "publishDate": "2026-12-23",
-      "publishTime": "22:45",
-      "thumbnail": "assets/img/thumb-roof-clay.jpg",
+      "publishDate": "2026-12-24",
+      "publishTime": "",
+      "thumbnail": "https://i.ytimg.com/vi/G02UhjBNOvA/hqdefault.jpg",
       "links": [
-        "https://youtube.com/shorts/sV6OIFjwgqk"
+        "https://youtube.com/shorts/G02UhjBNOvA"
       ],
-      "notes": "مجدول ٢٣ ديسمبر ١٠:٤٥ م",
+      "notes": "أعيد رفعه ٢٤ ديسمبر بعد حذف النسخة القديمة (الرابط القديم sV6oIFjwgqk اتشال)",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -587,6 +587,116 @@
         "uploaded": true,
         "scheduled": true,
         "published": true
+      }
+    },
+    {
+      "id": "jarag",
+      "title": "جراج العمارة… والعربية اللي بتدور لوحدها — والمفتاح في إيدي",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2026-12-31",
+      "publishTime": "21:30",
+      "thumbnail": "assets/img/thumb-jarag.jpg",
+      "links": [
+        "https://youtube.com/shorts/hNDyy-Tc5Jk"
+      ],
+      "notes": "مجدول ٣١ ديسمبر ٩:٣٠ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "bus-safar",
+      "title": "أتوبيس السفر اللي مش في الجدول — والتذكرة دي مش بتاعتك",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2026-12-31",
+      "publishTime": "22:45",
+      "thumbnail": "assets/img/thumb-bus.jpg",
+      "links": [
+        "https://youtube.com/shorts/meJ7Wp5-2G0"
+      ],
+      "notes": "مجدول ٣١ ديسمبر ١٠:٤٥ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "mahatta",
+      "title": "المحطة اللي القطر مش بيقف فيها — والقطر بيعدّي ومفيش مخرج",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2027-01-01",
+      "publishTime": "21:30",
+      "thumbnail": "assets/img/thumb-station.jpg",
+      "links": [
+        "https://youtube.com/shorts/HF3stfbgIP8"
+      ],
+      "notes": "مجدول ١ يناير ٩:٣٠ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "hammam-ghasl",
+      "title": "فيه حد بيغسل إيده في الحمام… وأنا ساكن لوحدي",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2027-01-01",
+      "publishTime": "22:45",
+      "thumbnail": "assets/img/thumb-hammam.jpg",
+      "links": [
+        "https://youtube.com/shorts/s3zoElrcZ84"
+      ],
+      "notes": "مجدول ١ يناير ١٠:٤٥ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "shaqqa-nour",
+      "title": "الشقة اللي قصادي نورها بيطفي بعدي بثانية",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2027-01-02",
+      "publishTime": "21:30",
+      "thumbnail": "assets/img/thumb-shaqqa.jpg",
+      "links": [
+        "https://youtube.com/shorts/2HLHl_qO4gQ"
+      ],
+      "notes": "مجدول ٢ يناير ٩:٣٠ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
       }
     }
   ]
