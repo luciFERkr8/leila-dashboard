@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T22:50+02:00",
+  "updatedAt": "2026-12-25T08:15+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -29,7 +29,7 @@
       "title": "رجعت البيت متأخر… واللي فتحلي مش أبوي",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "high",
       "publishDate": "2026-12-22",
       "publishTime": "22:45",
@@ -37,13 +37,13 @@
       "links": [
         "https://youtube.com/shorts/EnsRNUJzopk"
       ],
-      "notes": "مجدول النهاردة ٢٢ ديسمبر ١٠:٤٥ م",
+      "notes": "منشور",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -51,7 +51,7 @@
       "title": "GTA 6 النفق",
       "channel": "mostakawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "high",
       "publishDate": "2026-12-23",
       "publishTime": "18:00",
@@ -60,13 +60,13 @@
         "https://youtube.com/shorts/CmrNFd2Sh4Y",
         "https://www.tiktok.com/@ahmed.quran.eg/video/7722192893795896583"
       ],
-      "notes": "مجدول ٢٣ ديسمبر ٦:٠٠ م على يوتيوب وتيك توك",
+      "notes": "منشور",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -74,7 +74,7 @@
       "title": "بننام على السطح",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-23",
       "publishTime": "21:30",
@@ -82,13 +82,13 @@
       "links": [
         "https://youtube.com/shorts/fdgA1qOD1RU"
       ],
-      "notes": "مجدول ٢٣ ديسمبر ٩:٣٠ م",
+      "notes": "منشور",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -99,7 +99,7 @@
       "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-24",
-      "publishTime": "",
+      "publishTime": "07:35",
       "thumbnail": "https://i.ytimg.com/vi/G02UhjBNOvA/hqdefault.jpg",
       "links": [
         "https://youtube.com/shorts/G02UhjBNOvA"
@@ -118,7 +118,7 @@
       "title": "في حد تحت سريري — الأثر نازل تحته ومش راجع",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-24",
       "publishTime": "21:30",
@@ -126,13 +126,13 @@
       "links": [
         "https://youtube.com/shorts/LoWNqpRWUTI"
       ],
-      "notes": "مجدول ٢٤ ديسمبر ٩:٣٠ م",
+      "notes": "منشور",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -140,7 +140,7 @@
       "title": "كل ليلة حد بيدق بابي… ودلوقتي الدقة من جوه",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-24",
       "publishTime": "22:45",
@@ -148,13 +148,13 @@
       "links": [
         "https://youtube.com/shorts/KUlnIBDinls"
       ],
-      "notes": "مجدول ٢٤ ديسمبر ١٠:٤٥ م",
+      "notes": "منشور",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
