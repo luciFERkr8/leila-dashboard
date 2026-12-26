@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:15+02:00",
+  "updatedAt": "2026-12-26T02:55+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -691,6 +691,72 @@
         "https://youtube.com/shorts/2HLHl_qO4gQ"
       ],
       "notes": "مجدول ٢ يناير ٩:٣٠ م",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "taxi-3arefni",
+      "title": "سواق التاكسي كان عارف عنواني قبل ما أقوله",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2027-01-02",
+      "publishTime": "22:45",
+      "thumbnail": "assets/img/thumb-taxi.jpg",
+      "links": [
+        "https://youtube.com/shorts/QxaaRO7_LBM"
+      ],
+      "notes": "مجدول ٢ يناير ١٠:٤٥ م — صوت رعب (تجربة)",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "office-newguy",
+      "title": "الموظف الجديد عارف كل حاجة عني… وأنا مش عارف اسمه",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2027-01-03",
+      "publishTime": "21:30",
+      "thumbnail": "assets/img/thumb-office.jpg",
+      "links": [
+        "https://youtube.com/shorts/yajiOhzF408"
+      ],
+      "notes": "مجدول ٣ يناير ٩:٣٠ م — صوت رعب (تجربة)",
+      "pub": {
+        "thumb": true,
+        "ai": true,
+        "uploaded": true,
+        "scheduled": true,
+        "published": false
+      }
+    },
+    {
+      "id": "order-name",
+      "title": "الطلبية وصلت باسمي… واللي وصّلها ساكن في نفس الدور",
+      "channel": "hkawy",
+      "type": "short",
+      "stage": 7,
+      "priority": "high",
+      "publishDate": "2027-01-03",
+      "publishTime": "22:45",
+      "thumbnail": "assets/img/thumb-order.jpg",
+      "links": [
+        "https://youtube.com/shorts/Gi971fzvlzo"
+      ],
+      "notes": "مجدول ٣ يناير ١٠:٤٥ م — صوت رعب (تجربة)",
       "pub": {
         "thumb": true,
         "ai": true,
