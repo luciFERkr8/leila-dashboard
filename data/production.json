@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T02:55+02:00",
+  "updatedAt": "2026-12-31T19:45+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -594,21 +594,21 @@
       "title": "جراج العمارة… والعربية اللي بتدور لوحدها — والمفتاح في إيدي",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "high",
       "publishDate": "2026-12-31",
-      "publishTime": "21:30",
+      "publishTime": "19:30",
       "thumbnail": "assets/img/thumb-jarag.jpg",
       "links": [
         "https://youtube.com/shorts/hNDyy-Tc5Jk"
       ],
-      "notes": "مجدول ٣١ ديسمبر ٩:٣٠ م",
+      "notes": "منشور ٣١ ديسمبر ٧:٣٠ م",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
