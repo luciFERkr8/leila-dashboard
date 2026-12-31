@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:50+02:00",
+  "updatedAt": "2026-12-31T19:58+02:00",
   "videos": [
     {
       "id": "jar-fo2i",
@@ -162,7 +162,7 @@
       "title": "صور ليّا وأنا نايم — مصوّرة من جوه أوضتي",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-25",
       "publishTime": "21:30",
@@ -170,13 +170,13 @@
       "links": [
         "https://youtube.com/shorts/qXaJNsy6v3Q"
       ],
-      "notes": "مجدول 25 ديسمبر ٩:٣٠ م",
+      "notes": "منشور 2026-12-25",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -184,7 +184,7 @@
       "title": "أمي قالت لي في ضيف… وأنا اللي قلت لها عليه — قعد جنبي على السرير",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-25",
       "publishTime": "22:45",
@@ -192,13 +192,13 @@
       "links": [
         "https://youtube.com/shorts/S9TWbJVcOO4"
       ],
-      "notes": "مجدول 25 ديسمبر ١٠:٤٥ م",
+      "notes": "منشور 2026-12-25",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -206,7 +206,7 @@
       "title": "حد بيلمس كتفي قبل المنبه… وأنا ساكن لوحدي — وأنا اللي قفلت الباب",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-26",
       "publishTime": "21:30",
@@ -214,13 +214,13 @@
       "links": [
         "https://youtube.com/shorts/ZphaIC26KJE"
       ],
-      "notes": "مجدول 26 ديسمبر ٩:٣٠ م",
+      "notes": "منشور 2026-12-26",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -228,7 +228,7 @@
       "title": "أوضتي بتبقى أضيق كل ليلة… والحيطة بقت على كتفي",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-26",
       "publishTime": "22:45",
@@ -236,13 +236,13 @@
       "links": [
         "https://youtube.com/shorts/SlKAJadtC50"
       ],
-      "notes": "مجدول 26 ديسمبر ١٠:٤٥ م",
+      "notes": "منشور 2026-12-26",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -250,7 +250,7 @@
       "title": "الراجل اللي بيعدّ شباكنّا من تحت… النهاردة وقف قصادي",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-27",
       "publishTime": "21:30",
@@ -258,13 +258,13 @@
       "links": [
         "https://youtube.com/shorts/vihR5c7md00"
       ],
-      "notes": "مجدول 27 ديسمبر ٩:٣٠ م",
+      "notes": "منشور 2026-12-27",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -272,7 +272,7 @@
       "title": "صندوق بريدي فيه جواب بخطّي… وأنا مش كتبته",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-27",
       "publishTime": "22:45",
@@ -280,13 +280,13 @@
       "links": [
         "https://youtube.com/shorts/aU9ECcdv8Io"
       ],
-      "notes": "مجدول 27 ديسمبر ١٠:٤٥ م",
+      "notes": "منشور 2026-12-27",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -294,7 +294,7 @@
       "title": "الشقة رخيصة… لأن اللي سكنها قبلي ما خرجش منها",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-28",
       "publishTime": "21:30",
@@ -302,13 +302,13 @@
       "links": [
         "https://youtube.com/shorts/efxaXKxwD8A"
       ],
-      "notes": "مجدول 28 ديسمبر ٩:٣٠ م",
+      "notes": "منشور 2026-12-28",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -316,21 +316,21 @@
       "title": "جاري اللي بيسلّم عليّا من البلكونة… محدش ساكن في الشقة دي",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
-      "publishDate": "2026-12-28",
+      "publishDate": "2026-12-30",
       "publishTime": "22:45",
       "thumbnail": "assets/img/thumb-geary-balcona.jpg",
       "links": [
-        "https://youtube.com/shorts/W5ONDc9KgKg"
+        "https://youtube.com/shorts/8SChqDdaxFA"
       ],
-      "notes": "مجدول 28 ديسمبر ١٠:٤٥ م",
+      "notes": "منشور 2026-12-30",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -338,7 +338,7 @@
       "title": "الطلعة عندنا ١٤ دور… النهاردة بقيت ١٥",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-29",
       "publishTime": "21:30",
@@ -346,13 +346,13 @@
       "links": [
         "https://youtube.com/shorts/YrWFdqDnlKU"
       ],
-      "notes": "مجدول 29 ديسمبر ٩:٣٠ م",
+      "notes": "منشور 2026-12-29",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -360,7 +360,7 @@
       "title": "الميكروباص اللي بيوقف لوحده",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-29",
       "publishTime": "22:45",
@@ -368,13 +368,13 @@
       "links": [
         "https://youtube.com/shorts/wX1FIrOf_s8"
       ],
-      "notes": "مجدول 29 ديسمبر ١٠:٤٥ م",
+      "notes": "منشور 2026-12-29",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -382,21 +382,21 @@
       "title": "سوق الخضار اللي بيفتح بالليل",
       "channel": "hkawy",
       "type": "short",
-      "stage": 7,
+      "stage": 8,
       "priority": "mid",
       "publishDate": "2026-12-30",
-      "publishTime": "21:30",
+      "publishTime": "19:30",
       "thumbnail": "assets/img/thumb-night-market.jpg",
       "links": [
         "https://youtube.com/shorts/6y5JtxMyrKg"
       ],
-      "notes": "مجدول 30 ديسمبر ٩:٣٠ م",
+      "notes": "منشور 2026-12-30",
       "pub": {
         "thumb": true,
         "ai": true,
         "uploaded": true,
         "scheduled": true,
-        "published": false
+        "published": true
       }
     },
     {
@@ -612,28 +612,6 @@
       }
     },
     {
-      "id": "bus-safar",
-      "title": "أتوبيس السفر اللي مش في الجدول — والتذكرة دي مش بتاعتك",
-      "channel": "hkawy",
-      "type": "short",
-      "stage": 7,
-      "priority": "high",
-      "publishDate": "2026-12-31",
-      "publishTime": "22:45",
-      "thumbnail": "assets/img/thumb-bus.jpg",
-      "links": [
-        "https://youtube.com/shorts/meJ7Wp5-2G0"
-      ],
-      "notes": "مجدول ٣١ ديسمبر ١٠:٤٥ م",
-      "pub": {
-        "thumb": true,
-        "ai": true,
-        "uploaded": true,
-        "scheduled": true,
-        "published": false
-      }
-    },
-    {
       "id": "mahatta",
       "title": "المحطة اللي القطر مش بيقف فيها — والقطر بيعدّي ومفيش مخرج",
       "channel": "hkawy",
@@ -641,56 +619,12 @@
       "stage": 7,
       "priority": "high",
       "publishDate": "2027-01-01",
-      "publishTime": "21:30",
+      "publishTime": "19:30",
       "thumbnail": "assets/img/thumb-station.jpg",
       "links": [
         "https://youtube.com/shorts/HF3stfbgIP8"
       ],
-      "notes": "مجدول ١ يناير ٩:٣٠ م",
-      "pub": {
-        "thumb": true,
-        "ai": true,
-        "uploaded": true,
-        "scheduled": true,
-        "published": false
-      }
-    },
-    {
-      "id": "hammam-ghasl",
-      "title": "فيه حد بيغسل إيده في الحمام… وأنا ساكن لوحدي",
-      "channel": "hkawy",
-      "type": "short",
-      "stage": 7,
-      "priority": "high",
-      "publishDate": "2027-01-01",
-      "publishTime": "22:45",
-      "thumbnail": "assets/img/thumb-hammam.jpg",
-      "links": [
-        "https://youtube.com/shorts/s3zoElrcZ84"
-      ],
-      "notes": "مجدول ١ يناير ١٠:٤٥ م",
-      "pub": {
-        "thumb": true,
-        "ai": true,
-        "uploaded": true,
-        "scheduled": true,
-        "published": false
-      }
-    },
-    {
-      "id": "shaqqa-nour",
-      "title": "الشقة اللي قصادي نورها بيطفي بعدي بثانية",
-      "channel": "hkawy",
-      "type": "short",
-      "stage": 7,
-      "priority": "high",
-      "publishDate": "2027-01-02",
-      "publishTime": "21:30",
-      "thumbnail": "assets/img/thumb-shaqqa.jpg",
-      "links": [
-        "https://youtube.com/shorts/2HLHl_qO4gQ"
-      ],
-      "notes": "مجدول ٢ يناير ٩:٣٠ م",
+      "notes": "مجدول ١ يناير ٧:٣٠ م",
       "pub": {
         "thumb": true,
         "ai": true,
